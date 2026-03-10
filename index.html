@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>독끝 SKCT 1000제 - 3일의 기적!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        .sk-gradient {
+            background: linear-gradient(135deg, #E61911 0%, #FF5A00 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #E61911, #FF5A00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-padding {
+            padding-top: 120px;
+            padding-bottom: 120px;
+        }
+        .whisper-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .chat-bubble {
+            position: relative;
+            padding: 16px 20px;
+            border-radius: 1.5rem;
+            margin-bottom: 1.5rem;
+            max-width: 85%;
+            font-size: 0.95rem;
+        }
+        .chat-left {
+            background: #27272a;
+            color: #d4d4d8;
+            border-bottom-left-radius: 0.25rem;
+            align-self: flex-start;
+        }
+        .chat-right {
+            background: #450a0a;
+            color: #fee2e2;
+            border-bottom-right-radius: 0.25rem;
+            align-self: flex-end;
+            border: 1px solid #7f1d1d;
+        }
+        .surprise-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.03); opacity: 0.9; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        /* 배경 텍스트 */
+        .bg-text {
+            font-size: 18vw;
+            line-height: 1;
+            pointer-events: none;
+            z-index: 0;
+            letter-spacing: -0.05em;
+        }
+
+        /* 보일락 말락 수군수군 스타일 */
+        .hidden-whisper {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.3);
+            pointer-events: none;
+            z-index: 5;
+            white-space: nowrap;
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(var(--rotation)); }
+            50% { transform: translateY(-10px) rotate(var(--rotation)); }
+        }
+    </style>
+</head>
+<body class="bg-black">
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex flex-col items-center justify-center text-center px-6 overflow-hidden">
+        <!-- 배경 워터마크 -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 opacity-[0.02] font-black select-none bg-text">SKCT</div>
+        
+        <!-- 보일락 말락 숨겨진 수군수군 6개 배치 -->
+        <div class="hidden-whisper opacity-20" style="top: 15%; left: 5%; --rotation: -5deg;">🤫 "야 그거 3일이면 된대..."</div>
+        <div class="hidden-whisper opacity-[0.15]" style="top: 25%; right: 8%; --rotation: 3deg;">(속닥) "해설 꿀팁 미쳤음"</div>
+        <div class="hidden-whisper opacity-[0.1]" style="bottom: 30%; left: 10%; --rotation: 2deg;">"CBT 환경 똑같아서 깜놀"</div>
+        <div class="hidden-whisper opacity-20" style="bottom: 15%; right: 5%; --rotation: -3deg;">"나만 알고 싶다 진짜"</div>
+        <div class="hidden-whisper opacity-[0.08]" style="top: 40%; left: 3%; --rotation: 10deg;">"1000제면 걍 끝남"</div>
+        <div class="hidden-whisper opacity-[0.12]" style="bottom: 45%; right: 2%; --rotation: -8deg;">"독끝이 합격 족보라던데"</div>
+
+        <!-- 메인 콘텐츠 영역 -->
+        <div class="z-10 pt-24 mt-10">
+            <div class="inline-block bg-zinc-900 border border-zinc-700 px-5 py-2 rounded-full text-sm mb-10 tracking-[0.2em] text-zinc-400 font-bold">
+                🤫 (수군수군) 야, 이번 SKCT 그거 봤어?
+            </div>
+            <h1 class="text-4xl md:text-7xl font-extrabold mb-8 leading-[1.25]">
+                준비 기간 <span class="text-gradient">딱 3일,</span><br>
+                말도 안 되는 <span class="underline decoration-red-600 underline-offset-8">합격 실화</span>
+            </h1>
+            <p class="text-lg md:text-xl text-zinc-400 mb-14 max-w-2xl mx-auto leading-relaxed">
+                남들이 두꺼운 기본서와 씨름할 때,<br class="hidden md:block">
+                똑똑한 이들은 <span class="font-bold text-white">『독끝 SKCT 1000제』</span>로 끝냅니다.
+            </p>
+            <div class="flex flex-col items-center gap-8">
+                <a href="https://www.yes24.com/product/goods/181929795" target="_blank" class="sk-gradient px-10 py-5 rounded-2xl font-black text-xl surprise-badge shadow-[0_10px_40px_rgba(230,25,17,0.3)] hover:translate-y-[-2px] transition-all">
+                    합격 비밀 통로 입장 🎟️
+                </a>
+                <div class="flex gap-4 text-xs text-zinc-600 font-medium tracking-tighter">
+                    <span>#3일기적</span>
+                    <span>•</span>
+                    <span>#CBT적중</span>
+                    <span>•</span>
+                    <span>#1000제압살</span>
+                    <span>•</span>
+                    <span>#수열추리종결</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- The Gossip Section (수군수군 메인) -->
+    <section class="section-padding bg-zinc-950 border-y border-zinc-900">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-xl font-bold mb-16 text-center text-zinc-500 tracking-widest uppercase">Community Secret 🗨️</h2>
+            <div class="whisper-container flex flex-col">
+                <div class="chat-bubble chat-left">
+                    <p>"야... 나 SKCT 공부 하나도 안했는데 3일 뒤 시험이야... 포기해야 되냐?"</p>
+                </div>
+                <div class="chat-bubble chat-right">
+                    <p class="font-bold">"너 아직 '독끝 1000제' 몰라? 그거 3일 완성 커리대로만 돌려. 나도 그걸로 뒤집었어 (속닥)"</p>
+                </div>
+                <div class="chat-bubble chat-left">
+                    <p>"문제가 1,000개나 되는데 그걸 다 푼다고? 양치기 아님?"</p>
+                </div>
+                <div class="chat-bubble chat-right">
+                    <p>"양치기 ㄴㄴ. 해설지에 '문제해결 Tip'이 진짜배기야. 시간 단축하는 법 다 알려줌. 수열추리 200문제는 거의 족보 수준임."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Point 01: The Quantity -->
+    <section class="section-padding bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-red-500 font-black text-lg mb-2">SURPRISE 01</h2>
+                    <h3 class="text-4xl font-extrabold leading-tight">기본서? 집어치워.<br>단 한 권으로 <span class="text-gradient">압살한다.</span></h3>
+                </div>
+                <p class="text-zinc-500 max-w-sm">동종 교재 중 최다 문항 수록. 모의고사부터 기출유형까지 단 한 권에 모두 담았습니다.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="bg-black p-12 rounded-[2.5rem] border border-zinc-800 hover:border-zinc-700 transition-colors group">
+                    <div class="text-red-600 font-black text-6xl mb-6 group-hover:scale-110 transition-transform origin-left">700</div>
+                    <h4 class="text-2xl font-bold mb-4">실전 모의고사 7회분</h4>
+                    <p class="text-zinc-400 leading-relaxed">
+                        실전과 가장 유사한 난이도의 모의고사 700문항.<br>
+                        풀다 보면 출제자의 의도가 보이기 시작합니다.
+                    </p>
+                </div>
+                
+                <div class="bg-black p-12 rounded-[2.5rem] border border-zinc-800 hover:border-zinc-700 transition-colors group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-8">
+                        <span class="bg-zinc-800 text-zinc-400 text-xs px-3 py-1 rounded-full">PDF 혜택</span>
+                    </div>
+                    <div class="text-orange-500 font-black text-6xl mb-6 group-hover:scale-110 transition-transform origin-left">+300</div>
+                    <h4 class="text-2xl font-bold mb-4">수열추리 & 기출유형</h4>
+                    <p class="text-zinc-400 leading-relaxed">
+                        수험생들이 가장 어려워하는 수열추리만 200제.<br>
+                        기출유형 100제를 더해 빈틈을 1%도 남기지 않습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Point 02: CBT Experience -->
+    <section class="section-padding relative">
+        <!-- 배경에 숨겨진 수군수군 하나 더 -->
+        <div class="hidden-whisper opacity-[0.05]" style="top: 10%; left: 50%; --rotation: 0deg;">"CBT 통계 보고 약점 다 찾음"</div>
+        
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="bg-zinc-900 rounded-[2rem] p-4 shadow-2xl border border-zinc-800">
+                        <div class="flex gap-2 mb-4 px-2">
+                            <div class="w-3 h-3 rounded-full bg-zinc-700"></div>
+                            <div class="w-3 h-3 rounded-full bg-zinc-700"></div>
+                            <div class="w-3 h-3 rounded-full bg-zinc-700"></div>
+                        </div>
+                        <div class="bg-black rounded-xl p-8 aspect-video flex flex-col justify-between border border-zinc-800">
+                            <div>
+                                <div class="flex justify-between items-center mb-6 text-[10px] text-zinc-500 font-mono">
+                                    <span>SKCT ONLINE TEST - VERSION 2.0</span>
+                                    <span class="text-red-600 animate-pulse">● LIVE RECORDING</span>
+                                </div>
+                                <h5 class="text-lg font-bold mb-6">Q. 다음 수열의 물음표(?)에 들어갈 숫자는?</h5>
+                                <div class="flex justify-center gap-4 font-mono text-xl py-6 bg-zinc-950 rounded-lg">
+                                    <span>2</span><span>6</span><span>12</span><span>20</span><span class="text-red-500">?</span>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-3 border border-zinc-800 rounded-lg text-sm text-center">① 28</div>
+                                <div class="p-3 border border-red-900 bg-red-950/30 rounded-lg text-sm text-center font-bold">② 30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-red-500 font-black text-lg mb-2">SURPRISE 02</h2>
+                    <h3 class="text-4xl font-extrabold mb-8 leading-tight">"시험장 환경 그대로,<br>당황하지 않고 합격"</h3>
+                    <ul class="space-y-8">
+                        <li class="flex gap-5">
+                            <div class="w-10 h-10 sk-gradient rounded-xl flex items-center justify-center shrink-0 font-bold text-white shadow-lg">1</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">전 회차 CBT 응시권</h4>
+                                <p class="text-zinc-500">종이 책으로만 풀면 실전에서 당황합니다. 실제 CBT 환경을 100% 구현했습니다.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-5">
+                            <div class="w-10 h-10 sk-gradient rounded-xl flex items-center justify-center shrink-0 font-bold text-white shadow-lg">2</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">취약 유형 정밀 진단</h4>
+                                <p class="text-zinc-500">단순 채점이 아닙니다. 데이터를 통해 나의 약점 과목과 유형을 날카롭게 분석해 드립니다.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Day Roadmap -->
+    <section class="section-padding bg-zinc-950">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-black mb-16 italic italic">72-HOUR ROADMAP</h2>
+            
+            <div class="space-y-6 text-left">
+                <div class="group bg-zinc-900 p-8 rounded-2xl border border-zinc-800 flex flex-col md:flex-row md:items-center gap-6 hover:bg-zinc-800 transition-all">
+                    <div class="text-red-500 font-black text-4xl italic opacity-50 group-hover:opacity-100 transition-opacity">DAY 01</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">핵심 유형 정복</h4>
+                        <p class="text-zinc-500 text-sm">기출유형 31선과 해설지 속 '비밀 Tip'을 먼저 머릿속에 집어넣으세요.</p>
+                    </div>
+                </div>
+                <div class="group bg-zinc-900 p-8 rounded-2xl border border-zinc-800 flex flex-col md:flex-row md:items-center gap-6 hover:bg-zinc-800 transition-all">
+                    <div class="text-orange-500 font-black text-4xl italic opacity-50 group-hover:opacity-100 transition-opacity">DAY 02</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">모의고사 무한 루프</h4>
+                        <p class="text-zinc-500 text-sm">가장 중요한 시간. 모의고사를 풀며 실전 배분 감각을 극대화합니다.</p>
+                    </div>
+                </div>
+                <div class="group bg-zinc-900 p-8 rounded-2xl border border-zinc-800 flex flex-col md:flex-row md:items-center gap-6 hover:bg-zinc-800 transition-all">
+                    <div class="text-yellow-500 font-black text-4xl italic opacity-50 group-hover:opacity-100 transition-opacity">DAY 03</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">CBT 최종 점검</h4>
+                        <p class="text-zinc-500 text-sm">온라인 CBT로 최종 성적 확인 후, 수열추리 200제로 완벽한 마무리.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section-padding text-center relative overflow-hidden">
+        <div class="absolute inset-0 sk-gradient opacity-[0.05] blur-[120px]"></div>
+        <div class="relative z-10 px-6">
+            <h2 class="text-4xl md:text-6xl font-black mb-10 leading-tight">
+                준비는 우리가 했습니다.<br>당신은 <span class="text-red-600">합격</span>만 하세요.
+            </h2>
+            <div class="flex flex-col items-center">
+                <a href="https://www.yes24.com/product/goods/181929795" target="_blank" class="sk-gradient px-16 py-8 rounded-full font-black text-3xl shadow-[0_20px_60px_rgba(230,25,17,0.4)] hover:scale-105 transition-all mb-8">
+                    지금 바로 합격하러 가기 👉
+                </a>
+                <div class="flex items-center gap-6 text-sm font-bold text-zinc-600">
+                    <span>🏆 YES24 베스트 1위</span>
+                    <span class="w-1.5 h-1.5 bg-zinc-800 rounded-full"></span>
+                    <span>애드투 공식 제작</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-zinc-900 text-center text-zinc-700 text-xs">
+        <p class="opacity-50 tracking-tighter">© 2026 Addto Corp. 독끝 SKCT 최신 기출분석 1000제.</p>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('section, header > div.z-10').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10', 'ease-out');
+            observer.observe(el);
+        });
+        setTimeout(() => {
+            const heroContent = document.querySelector('header > div.z-10');
+            if(heroContent) heroContent.classList.add('opacity-100', 'translate-y-0');
+        }, 100);
+    </script>
+</body>
+</html>
